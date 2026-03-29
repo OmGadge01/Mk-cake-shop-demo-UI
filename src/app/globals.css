@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Prevents the page from jumping when a scrollbar appears/disappears */
+    scrollbar-gutter: stable; 
+  }
+
+  body {
+    /* Matching our warm, organic bakery theme */
+    @apply bg-stone-50 text-stone-900;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Elegant Text Selection */
+  ::selection {
+    @apply bg-rose-200/60 text-stone-900;
+  }
+
+  /* Accessible Global Focus Rings (Removes default ugly blue borders) */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-stone-900 ring-offset-2 ring-offset-stone-50 transition-shadow;
+  }
+}
+
+/* --- Custom Scrollbar --- */
+/* Kept outside @layer base to ensure broad browser compatibility */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-red-500;
+}
+
+/* Adding a border to the thumb gives it a nice "floating" pill look */
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-300 rounded-full border-[2px] border-solid border-stone-100;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-stone-400;
+}
