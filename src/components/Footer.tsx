@@ -3,7 +3,8 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Cake, Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
+import { Cake, MapPin, Phone, Mail } from "lucide-react";
+import { FaInstagram, FaFacebook, FaTwitter } from "react-icons/fa";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
