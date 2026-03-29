@@ -9,7 +9,7 @@ if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-export default function Footer() {
+export default function footer() {
   const footerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
